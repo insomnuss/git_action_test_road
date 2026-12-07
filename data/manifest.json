@@ -1,9 +1,9 @@
 {
-  "version": "data-20261129-2336",
-  "generated_at": "2026-11-30T04:15:21+00:00",
+  "version": "data-20261206-2349",
+  "generated_at": "2026-12-07T04:29:03+00:00",
   "source": "한국도로공사 영업소간 통행요금 조회 (OpenAPI, data.go.kr/data/15111644)",
   "source_file": "https://data.ex.co.kr/openapi/toll/bhoinstIntoTollList (자동 수집)",
-  "rows": 355664,
+  "rows": 360560,
   "columns": [
     "start_code",
     "start_name",
@@ -44,17 +44,17 @@
     {
       "name": "toll_fares.sqlite.gz",
       "note": "gzip SQLite (인덱스 포함) - 앱은 이걸 받아 압축 해제 후 바로 조회",
-      "bytes": 8308852,
-      "sha256": "5c32e223babbbeb72a4963588e58119b0e4b202cfb4d9dec7bcbfc4c0187d0b6",
-      "url": "https://cdn.jsdelivr.net/gh/insomnuss/git_action_test_road@data-20261129-2336/data/toll_fares.sqlite.gz",
-      "uncompressed_bytes": 42049536
+      "bytes": 8437032,
+      "sha256": "a0adc9032b6fbbdd130647065b1e16cf55e9802354288bbe670b901225c739e6",
+      "url": "https://cdn.jsdelivr.net/gh/insomnuss/git_action_test_road@data-20261206-2349/data/toll_fares.sqlite.gz",
+      "uncompressed_bytes": 42631168
     },
     {
       "name": "toll_fares.csv.gz",
       "note": "gzip CSV - 다른 도구/디버깅용",
-      "bytes": 4540227,
-      "sha256": "43701ae19ffad4c6f058ac6e13be2878d10fbf404c80af11a0372cf6e351cdbf",
-      "url": "https://cdn.jsdelivr.net/gh/insomnuss/git_action_test_road@data-20261129-2336/data/toll_fares.csv.gz"
+      "bytes": 4602319,
+      "sha256": "c1adec98cee9db62fb8921c67da41810cb7bfa0acd95255768da01adb8e9decf",
+      "url": "https://cdn.jsdelivr.net/gh/insomnuss/git_action_test_road@data-20261206-2349/data/toll_fares.csv.gz"
     }
   ]
 }
